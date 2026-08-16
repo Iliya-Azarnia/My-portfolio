@@ -1,0 +1,125 @@
+.hero {
+            background-color: black;
+        }
+        .background-pic {
+            width: 100% ;
+            margin: 0px ;
+            position: relative;
+            margin-top: 50px;
+        }
+        .first-name, 
+        .last-name {
+            font-size: 55px;
+            color: white;
+            position: absolute;
+            top: 200px;
+        }
+        .first-name {
+            margin-left: 60px;
+        }
+        .last-name {
+            margin-left: 167px;
+            color: rgb(24, 126, 225);
+        }
+        .upper-text {
+            position: absolute;
+            color: rgb(24, 126, 225) ;
+            top: 130px;
+            font-size: 20px;
+            margin-left: 60px ;
+        }
+        .about-short {
+            font-size: 22px ;
+            color: rgb(180 , 185 , 195);
+            position: absolute;
+            top: 320px;
+            width: 600px;
+            margin-left: 60px ;
+            line-height: 35px;
+        }
+        .location   {
+            position: absolute;
+            top: 500px;
+            font-size: 20px ;
+            margin-left: 60px ;
+            color: rgb(180 , 185 , 195);
+        }
+        .location img {
+            width: 20px ;
+            margin-right: 10px;
+            transform: translateY(3px);
+                }
+        .view-work {
+            position: absolute;
+            top: 565px ;
+            margin-left: 60px ;
+            transition: 0.3s ;
+        }
+        .view-work button {
+            background-color: rgb(24, 126, 225) ;
+            border: 0px solid ;
+            height: 42px ;
+            width: 190px;
+            border-radius: 10px ;
+        }
+        .view-work a {
+            font-size: 17px;
+            color: rgb(255, 255, 255) ;
+            text-decoration: none ;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .view-work img {
+            width: 20px;
+            margin-right: 8px ;
+        }
+        .view-work:hover {
+            opacity: 0.8;
+        }
+        @media (max-width: 600px) {
+
+    .hero {
+        min-height: 70vh;
+        padding: 100px 25px 50px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .upper-text {
+        font-size: 15px;
+        line-height: 1.1;
+        max-width: 100%;
+        margin-left: -10px;
+        margin-top: -15px;
+    }
+
+    .first-name ,
+    .last-name  {
+        font-size: 30px;
+        line-height: 1.6;
+        max-width: 330px;
+        font-weight: bold;
+    }
+    .first-name {
+        margin-left: -10px;
+    }
+    .last-name {
+        margin-left: 55px ;
+    }
+    .about-short {
+        font-size: 16px ;
+        margin-left: -10px;
+        margin-top: 22px;
+        width: 385px;
+    }
+    .location {
+        font-size: 16px;
+        margin-top: 17px;
+        margin-left: -10px ;
+    }
+    .view-work {
+        margin-top: 27px;
+        margin-left: -10px ;
+    }
+}

@@ -1,0 +1,165 @@
+.contact-section {
+    background: #05070b;
+    color: white;
+    text-align: center;
+    padding: 90px 5%;
+}
+
+.contact-label {
+    color: #187eff;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.contact-section h2 {
+    font-size: 55px;
+    margin: 0;
+}
+
+.contact-line {
+    width: 130px;
+    height: 3px;
+    background: #187eff;
+    margin: 20px auto 40px;
+}
+
+.contact-description {
+    color: #c5c9d1;
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 45px;
+}
+
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.social-links img {
+    width: 45px ;
+}
+
+.social-card {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    gap: 18px;
+
+    padding: 24px 12px;
+
+    background: #0b0f16;
+    border: 1px solid #252b35;
+    border-radius: 10px;
+
+    color: white;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    color: #187eff;
+}
+
+.social-name {
+    font-size: 18px;
+}
+
+.social-card:hover {
+    border-color: #187eff;
+    transform: translateY(-3px);
+}
+
+.email-card {
+    max-width: 650px;
+    margin: 26px auto 0;
+    padding: 25px 38px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 25px;
+    background: #0b0f16;
+    border: 1px solid #252b35;
+    border-radius: 12px;
+
+    text-align: left;
+}
+.email-card img {
+    width: 40px ;
+}
+
+.email-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    color: #187eff;
+}
+
+.email-title {
+    color: #187eff;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.email-address {
+    color: white;
+    font-size: 20px;
+}
+
+.gmail-button {
+    padding: 10px 20px;
+
+    color: #187eff;
+    text-decoration: none;
+
+    border: 1px solid #187eff;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.gmail-button:hover {
+    background: #187eff;
+    color: white;
+}
+
+footer {
+    background: #05070b;
+    border-top: 1px solid #252b35;
+    color: #7a7a7a;
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width: 600px) {
+    .social-links {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 12px;
+    }
+    .contact-description {
+        font-size: 18px;
+    }
+
+    .social-card {
+        grid-column: span 2;
+    }
+
+    .social-card:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .social-card:nth-child(5) {
+        grid-column: 4 / span 2;
+    }
+    .gmail-button {
+        display: none;
+    }
+}

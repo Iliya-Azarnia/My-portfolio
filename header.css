@@ -1,0 +1,64 @@
+header{
+            height: 70px ;
+            width: 100% ;
+            position: fixed;
+            display: flex;
+            flex-direction: row;
+            z-index: 10 ;
+            align-items: center;
+            background-color: rgb(0, 0, 10);
+            border-bottom: 1px solid rgb(24, 126, 225 , 0.20);
+        }
+        .right-part {
+            margin-left:45%;
+            display: flex;
+            justify-content: space-between;
+            flex-direction: row;
+            align-content: center;            
+        }
+        .left-part {
+            font-size: 26px;
+            margin-left: 28px;
+            font-weight: bold;
+            color: white;
+            white-space: nowrap;
+        }
+        .header-buttons a {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+        .header-buttons button {
+            font-size: 20px;
+            border: 0px solid ;
+            background-color:rgb(0, 0, 0) ;
+            margin-right: 43px ;
+        }
+        .header-buttons:hover a {
+            color: rgb(24, 126, 225);
+        }
+        @media (max-width: 600px) {
+            .left-part {
+                font-size: 0;
+            }
+
+            .left-part::after {
+                content: "AZ.";
+                font-size: 15px;
+            }
+            .header {
+                padding: 15px 20px;
+            }
+
+            .header-buttons button {
+                margin-right: 10px;
+                font-size: 2px;
+            }
+            .right-part {
+                margin-left: 10%;
+            }
+
+            .header-buttons a {
+                font-size: 12px;
+            }
+        }
